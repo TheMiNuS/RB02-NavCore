@@ -1,0 +1,212 @@
+(footprint "Lora_SX1276_Module"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 9.144 -15.24 0)
+		(layer "F.SilkS")
+		(uuid "6ef8309f-a24e-4abb-8d63-0ab154dff590")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Lora_SX1276_Module"
+		(at 6.096 -8.128 90)
+		(layer "F.Fab")
+		(uuid "c42c38e0-77fb-4544-a021-fb22283e102f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79657984-d129-4b4f-a023-727c83f9ae64")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40943e89-55b9-4501-8a6a-a94bbab9c331")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c879753b-2fbe-43e6-a707-f56993a1119e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -16.256)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61b52a85-9f30-4814-84ee-b9b1460e8a32")
+	)
+	(fp_line
+		(start 0 0)
+		(end 16.256 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "95cf480d-1ed4-4d25-965c-9b84ac6708cb")
+	)
+	(fp_line
+		(start 16.256 -16.256)
+		(end 0 -16.256)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "41b14f43-5b76-4ea6-8e80-384ef89b8249")
+	)
+	(fp_line
+		(start 16.256 0)
+		(end 16.256 -16.256)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "354bada8-6d7a-45fb-b213-3f24ad2f7eae")
+	)
+	(pad "1" smd rect
+		(at 1.397 -15.24)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "66b56ea4-21db-4b85-a8ac-0c0bf1ebafef")
+	)
+	(pad "2" smd rect
+		(at 1.397 -13.208)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "727f6755-bc0d-4159-98a3-480c3f4a3cb3")
+	)
+	(pad "3" smd rect
+		(at 1.397 -11.176)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ef26fc16-e85b-45b9-b8ab-41f540f524b5")
+	)
+	(pad "4" smd rect
+		(at 1.397 -9.144)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b01e208b-db2f-43a2-9b6c-45bc515d15ca")
+	)
+	(pad "5" smd rect
+		(at 1.397 -7.112)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "619f17ff-290b-47f2-b141-0180b8b98e7c")
+	)
+	(pad "6" smd rect
+		(at 1.397 -5.08)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1d42cfb2-979b-4e7c-b5c0-df1d0967ba15")
+	)
+	(pad "7" smd rect
+		(at 1.397 -3.048)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d703b0c2-a781-4c2b-a429-70fa5cdcd6c3")
+	)
+	(pad "8" smd rect
+		(at 1.397 -1.016)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "97b7aea7-f802-4969-a834-81872dd12a1b")
+	)
+	(pad "9" smd rect
+		(at 14.859 -1.016)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f00736c6-bee4-40ea-bfcb-760a595ebf23")
+	)
+	(pad "10" smd rect
+		(at 14.859 -3.048)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "580a9ea5-ef80-4e62-b51f-75734663664a")
+	)
+	(pad "11" smd rect
+		(at 14.859 -5.08)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "15ae2114-fb5b-4831-8a94-37f0007e30cf")
+	)
+	(pad "12" smd rect
+		(at 14.859 -7.112)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "841ff95b-9bf1-4a84-817d-5f47c37b9551")
+	)
+	(pad "13" smd rect
+		(at 14.859 -9.144)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "6a92fd12-eb78-4642-b213-69a5092e28c8")
+	)
+	(pad "14" smd rect
+		(at 14.859 -11.176)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "cbc0c844-7ddd-45a0-be5d-68bd8b6c2e1d")
+	)
+	(pad "15" smd rect
+		(at 14.859 -13.208)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "57e36a77-f361-4a7f-84c4-4329d2676763")
+	)
+	(pad "16" smd rect
+		(at 14.859 -15.24)
+		(size 4 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "9197e9d3-c3c6-4aaa-bd98-34fcdbcd40c6")
+	)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/RFM95 LoRa v15.step"
+		(offset
+			(xyz 0.1 16.1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

@@ -1,0 +1,26 @@
+# KiCad temporary and cache files
+*.bak
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+sym-lib-table-bak
+
+# Auto-generated files
+*.net
+*.xml
+*.dcm
+*.cmp
+*.erc
+*.cache.lib
+
+# Gerber / fabrication outputs (keep only exported versions you want to track)
+*.gbr
+*.drl
+*.pos
+*.map
+*.zip
+
+# Simulation files
+*.raw
+*.spice
+

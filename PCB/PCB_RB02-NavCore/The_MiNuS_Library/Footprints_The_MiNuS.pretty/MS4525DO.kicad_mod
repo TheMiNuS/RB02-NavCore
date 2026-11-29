@@ -1,0 +1,223 @@
+(footprint "MS4525DO"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOIC, 8 Pin")
+	(tags "SOIC SO")
+	(property "Reference" "REF**"
+		(at -4.9 -9 0)
+		(layer "F.SilkS")
+		(uuid "1900c64b-6ab1-4457-9978-886c4f91083c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MS4525DO"
+		(at -3.1 -7.3 0)
+		(layer "F.Fab")
+		(uuid "0a82a5a5-c461-4ea3-8814-4598c02af29b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4bed7e78-c82d-40fc-8213-315cb98ee59e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4a18f3-36f6-4f2f-925e-64480f2e39d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -9.857364 -5.842) (xy -10.132 -6.219625) (xy -9.582728 -6.219625)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f3c8782f-728e-4944-8466-62e63bcbf473")
+	)
+	(fp_line
+		(start -9.906 -4.826)
+		(end -9.906 4.019)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "45603b2f-0b58-49f4-9c2c-e0704f1f723e")
+	)
+	(fp_line
+		(start -9.906 -4.826)
+		(end -9.1645 -6.0755)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b46c0361-67a8-4693-b40d-8a31718ad7b7")
+	)
+	(fp_line
+		(start 2.794 4.064)
+		(end -9.906 4.064)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52183b48-406f-4317-a630-5a9932b08a50")
+	)
+	(fp_line
+		(start 2.79981 -6.122054)
+		(end -9.144 -6.096)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5109d27a-a7da-4537-b91d-6851a6fa742b")
+	)
+	(fp_line
+		(start 2.8 -6.1214)
+		(end 2.794 4.064)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58258db0-70f8-4016-bf66-b86d5026350b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.27 -1.778 0)
+		(layer "F.Fab")
+		(uuid "89029782-418c-47c3-b851-c53476dfe239")
+		(effects
+			(font
+				(size 0.98 0.98)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text_box ""
+		(start -11.041 -14)
+		(end 3.841 4.584)
+		(margins 1.0025 1.0025 1.0025 1.0025)
+		(layer "F.CrtYd")
+		(uuid "bd73aa8d-833b-46a6-91bc-2255fc58bfee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left top)
+		)
+		(border yes)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -9.9 -4.8)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bb04c4cb-a976-46c7-b05d-670392022c99")
+	)
+	(pad "2" thru_hole circle
+		(at -9.9 -2.3)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d4c9be75-5b86-4226-8c22-3d30f05b3468")
+	)
+	(pad "3" thru_hole circle
+		(at -9.9 0.2)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "03c41efb-1d8c-4572-99bd-64ab22499116")
+	)
+	(pad "4" thru_hole circle
+		(at -9.9 2.7)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9bc415c5-6e4a-4e93-b0c9-c698f0222241")
+	)
+	(pad "5" thru_hole circle
+		(at 2.8 2.7)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f7a9684e-fbaf-4f9c-8c46-06656b3a2684")
+	)
+	(pad "6" thru_hole circle
+		(at 2.8 0.2)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f869ff75-794c-4aaf-b621-396ec3728d38")
+	)
+	(pad "7" thru_hole circle
+		(at 2.8 -2.3)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5157d0af-8900-4775-ba4f-2268d46da959")
+	)
+	(pad "8" thru_hole circle
+		(at 2.8 -4.8)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d346ff9e-1bd2-4563-bdaf-86b56efa1ba9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/The_MiNuS_Library/3D Models/ms4525-ds-p_p2-54_l17-4_w12-4.stp"
+		(offset
+			(xyz -3.5 1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)

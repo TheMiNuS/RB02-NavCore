@@ -1,0 +1,222 @@
+(footprint "GY-GPSV3-NEO-6M-7M-M8N"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 19.304 -1.524 0)
+		(layer "F.SilkS")
+		(uuid "64532bcb-dc7a-4d7e-a173-b2795c59ead4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GY-GPSV3-NEO-6M-7M-M8N"
+		(at 18.796 -24.384 0)
+		(layer "F.Fab")
+		(uuid "bba719c9-442d-4069-9074-ab300dfbb54b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c9a12fa-4e64-4a9e-952e-d8c64cdf8f36")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6255ca3-643f-478c-af7b-454d4d7d4d08")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -25.908)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e18d78a-2964-49e8-a633-17bc95febb02")
+	)
+	(fp_line
+		(start 0 0)
+		(end 36.068 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5809fe2b-9fb2-4dac-986c-4f420191efda")
+	)
+	(fp_line
+		(start 36.068 -25.908)
+		(end 0 -25.908)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "88a4fcee-b80c-4fc5-a4e3-8ae6f73e6b1e")
+	)
+	(fp_line
+		(start 36.068 0)
+		(end 36.1 -6.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "970b6bfa-2964-4a3f-94bc-b590632c0667")
+	)
+	(fp_line
+		(start 36.1 -14.5)
+		(end 36.068 -25.908)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "903a35ab-709d-4e38-8972-9344980e4166")
+	)
+	(pad "" smd circle
+		(at 2.54 -23.114)
+		(size 3.11 3.11)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "75e5de8e-036d-4192-b0ff-5605f75b8aa0")
+	)
+	(pad "" smd circle
+		(at 2.54 -2.794)
+		(size 3.11 3.11)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "007027f5-4307-43bf-b8c7-6cc20bae50d0")
+	)
+	(pad "" smd circle
+		(at 33.02 -23.114)
+		(size 3.11 3.11)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f5626df2-1e8a-4eb9-b7a6-0a75e0c3437f")
+	)
+	(pad "" smd rect
+		(at 33.02 -13.208)
+		(size 8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d88d3e7-4ff8-4c78-a184-513be4626f48")
+	)
+	(pad "" smd rect
+		(at 33.02 -10.668)
+		(size 8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "86bc3256-51f0-4431-8d2e-58c7cbf3b528")
+	)
+	(pad "" smd rect
+		(at 33.02 -8.128)
+		(size 8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a6241f83-8856-49ad-8c6d-bd3acc4b986d")
+	)
+	(pad "" smd circle
+		(at 33.02 -2.794)
+		(size 3.11 3.11)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "80eb9aa9-1ec7-40b8-9681-cbbacc4fc5db")
+	)
+	(pad "1" thru_hole circle
+		(at 1.524 -16.764)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "2de68430-7b9b-4325-a87b-44d1afdffec6")
+	)
+	(pad "2" thru_hole circle
+		(at 1.524 -14.224)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "9b7accf5-0909-40be-b735-4598263d2640")
+	)
+	(pad "3" thru_hole circle
+		(at 1.524 -11.684)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "b6c28dc3-d19e-4899-a509-11a87c37e3ae")
+	)
+	(pad "4" thru_hole circle
+		(at 1.524 -9.144)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "990e04aa-5374-484a-9841-3bb38fe28c7f")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "F.SilkS")
+		(uuid "904a43c8-1589-43ec-8745-1688168abeee")
+		(name "Ni Vias  and Fill under GPS Module")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 0 -25.908) (xy 36.068 -25.908) (xy 36.068 0) (xy 0 0)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/The_MiNuS_Library/3D Models/GPS_ublox_board.step"
+		(offset
+			(xyz 35.5 26.3 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -180)
+		)
+	)
+)

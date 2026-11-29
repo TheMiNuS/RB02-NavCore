@@ -1,0 +1,215 @@
+(footprint "MPV5004DP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOIC, 8 Pin")
+	(tags "SOIC SO")
+	(property "Reference" "REF**"
+		(at 0 -7.874 0)
+		(layer "F.SilkS")
+		(uuid "1900c64b-6ab1-4457-9978-886c4f91083c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MP3V5004DP"
+		(at -1.27 4.064 0)
+		(layer "F.Fab")
+		(uuid "0a82a5a5-c461-4ea3-8814-4598c02af29b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4bed7e78-c82d-40fc-8213-315cb98ee59e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4a18f3-36f6-4f2f-925e-64480f2e39d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -9.857364 -5.842) (xy -10.132 -6.219625) (xy -9.582728 -6.219625)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f3c8782f-728e-4944-8466-62e63bcbf473")
+	)
+	(fp_line
+		(start -9.906 -4.826)
+		(end -9.906 4.019)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "45603b2f-0b58-49f4-9c2c-e0704f1f723e")
+	)
+	(fp_line
+		(start -9.906 -4.826)
+		(end -9.1645 -6.0755)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b46c0361-67a8-4693-b40d-8a31718ad7b7")
+	)
+	(fp_line
+		(start 6.776 4.064)
+		(end -9.906 4.064)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52183b48-406f-4317-a630-5a9932b08a50")
+	)
+	(fp_line
+		(start 6.858 -6.096)
+		(end -9.144 -6.096)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5109d27a-a7da-4537-b91d-6851a6fa742b")
+	)
+	(fp_line
+		(start 6.858 -6.096)
+		(end 6.858 4.064)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58258db0-70f8-4016-bf66-b86d5026350b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.27 -1.778 0)
+		(layer "F.Fab")
+		(uuid "89029782-418c-47c3-b851-c53476dfe239")
+		(effects
+			(font
+				(size 0.98 0.98)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text_box ""
+		(start -11.938 -6.858)
+		(end 9.144 4.826)
+		(margins 1.0025 1.0025 1.0025 1.0025)
+		(layer "F.CrtYd")
+		(uuid "bd73aa8d-833b-46a6-91bc-2255fc58bfee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left top)
+		)
+		(border yes)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -9.906 -4.826)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "5c9ab90e-8931-445b-ac9a-e87b2347fee1")
+	)
+	(pad "2" smd roundrect
+		(at -9.906 -2.286)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c48618ac-ca34-472c-be46-4f2b035a550f")
+	)
+	(pad "3" smd roundrect
+		(at -9.906 0.254)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "cb5bc9df-09e6-4d40-845d-f0784ae006e4")
+	)
+	(pad "4" smd roundrect
+		(at -9.906 2.794)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e6acf007-d049-460e-8280-3b3a27effa83")
+	)
+	(pad "5" smd roundrect
+		(at 6.858 2.794)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "08ec8a6e-abab-4ef0-852c-e59316fa8b0a")
+	)
+	(pad "6" smd roundrect
+		(at 6.858 0.254)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ba3295d0-2935-4104-a50a-a31dc1ac1896")
+	)
+	(pad "7" smd roundrect
+		(at 6.858 -2.286)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "4f380f8a-19e3-4bb1-ae7e-052cdd49e223")
+	)
+	(pad "8" smd roundrect
+		(at 6.858 -4.826)
+		(size 2.54 1.52)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e5b766d7-0a65-4fd1-9ada-72a06aafc4d7")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/MP3V5004DP.step"
+		(offset
+			(xyz -3 1.5 3.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 180)
+		)
+	)
+)

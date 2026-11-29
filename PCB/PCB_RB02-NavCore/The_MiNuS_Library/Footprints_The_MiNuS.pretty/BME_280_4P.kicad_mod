@@ -1,0 +1,240 @@
+(footprint "BME_280_4P"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x04 2.54mm single row")
+	(property "Reference" "REF**"
+		(at 0 -2.33 0)
+		(layer "F.SilkS")
+		(uuid "839cb355-a431-4a5f-a46d-bf0956fb7b82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BME_280"
+		(at 6.223 11.303 0)
+		(layer "F.Fab")
+		(uuid "32894272-bb7d-404a-8d9d-2328201fc470")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae0d1b40-f277-4e32-bfaa-4d2af661be9e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef78631c-4759-45cb-aae3-de5c2f8fa42e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.524 -1.651)
+		(end -1.524 9.144)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c6f1cef-051a-49ea-a98f-f4a614b26afa")
+	)
+	(fp_line
+		(start -1.524 -1.651)
+		(end 13.843 -1.651)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "36701978-7cf9-4c16-908b-6d4500d72b7d")
+	)
+	(fp_line
+		(start -1.517 9.144)
+		(end 13.843 9.144)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51704f0c-2e88-4196-b074-e9a3b360f114")
+	)
+	(fp_line
+		(start 13.843 -1.651)
+		(end 13.843 9.144)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53bb9c7e-460d-48d7-8943-b81bb5110031")
+	)
+	(fp_line
+		(start -1.778 -1.778)
+		(end -1.778 9.398)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "08cda860-d57b-457a-aaee-7b12a4b5e289")
+	)
+	(fp_line
+		(start -1.778 9.398)
+		(end 13.97 9.398)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f7af447f-acd0-4cd5-a472-e4015d9953cf")
+	)
+	(fp_line
+		(start 13.97 -1.778)
+		(end -1.778 -1.778)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "da4995eb-1a63-4c93-bc37-96e693af9987")
+	)
+	(fp_line
+		(start 13.97 9.4)
+		(end 13.97 -1.778)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ccb42ba2-d462-4f42-9efe-bebeb2507228")
+	)
+	(fp_line
+		(start -1.27 -0.635)
+		(end -0.635 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b6682ed-9320-438b-adb1-14e2d6265ca6")
+	)
+	(fp_line
+		(start -1.27 8.89)
+		(end -1.27 -0.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cce586d1-7777-4965-a6de-dd3bca80938f")
+	)
+	(fp_line
+		(start -0.635 -1.27)
+		(end 1.27 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14e6ad79-68bd-4f88-a2a4-6b3d41c5f270")
+	)
+	(fp_line
+		(start 1.27 -1.27)
+		(end 1.27 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "536b8731-7b5d-4039-9ae7-5d9cfd9e20bd")
+	)
+	(fp_line
+		(start 1.27 8.89)
+		(end -1.27 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dbf87644-fe5c-4b94-b7f0-21c301bf3c92")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.81 90)
+		(layer "F.Fab")
+		(uuid "5c46190b-5f0d-4d1b-b3e5-7b6429b38159")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7f639655-a0ce-42f3-97ff-2e127e4a34b6")
+	)
+	(pad "2" thru_hole oval
+		(at 0 2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f05f7c8-867c-4558-88b2-50d529a0807a")
+	)
+	(pad "3" thru_hole oval
+		(at 0 5.08)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "554c865a-bf77-4b2e-b184-4f1720fee5ac")
+	)
+	(pad "4" thru_hole oval
+		(at 0 7.62)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "12106396-b7df-4539-bf2b-26bf60642c25")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/Sensor BME280_4P.stp"
+		(offset
+			(xyz 5.5 -3.8 4.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 90)
+		)
+	)
+)

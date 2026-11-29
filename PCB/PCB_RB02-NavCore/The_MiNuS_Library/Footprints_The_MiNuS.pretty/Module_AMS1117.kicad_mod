@@ -1,0 +1,148 @@
+(footprint "Module_AMS1117"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 13.208 -9.906 0)
+		(layer "F.SilkS")
+		(uuid "3aa6cd6e-3326-46e2-8e72-262bf45b8fcd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Module_AMS1117"
+		(at 12.446 -5.842 0)
+		(layer "F.Fab")
+		(uuid "0e6a2a2b-874c-497b-be69-1e0c81a9ca7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a69700ff-9e85-4d1f-82e5-2fc5651bd59a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5e6adc9-bbe7-499c-9d21-2d3a5a3c177c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a44bdbd0-f620-453f-bc6a-9711fbd32e6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -11.176)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b9b44d8-675d-4074-83dc-49cfb2b2eb63")
+	)
+	(fp_line
+		(start 0 0)
+		(end 25.4 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "efce3545-3f5b-4f7e-81dd-4c681ecf0bf4")
+	)
+	(fp_line
+		(start 25.4 -11.176)
+		(end 0 -11.176)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "764ad620-f265-4811-952c-7979332d1535")
+	)
+	(fp_line
+		(start 25.4 0)
+		(end 25.4 -11.176)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa58efc9-6e5b-4794-b4e3-11f38731a615")
+	)
+	(pad "1" thru_hole circle
+		(at 2.54 -6.858)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "45646925-29f5-4e0a-8966-ea1728f14401")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 -4.318)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "b6112266-99bb-47b0-987e-758f3fae0786")
+	)
+	(pad "3" thru_hole circle
+		(at 22.86 -4.318)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "e776cbba-7eac-4e07-aecf-4d1cfee7edb8")
+	)
+	(pad "4" thru_hole circle
+		(at 22.86 -6.858)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Mask" "B.Cu")
+		(remove_unused_layers no)
+		(uuid "dd72bf26-5d16-41fc-9668-962559363d66")
+	)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/AMS1117-POWER-Module.STEP"
+		(offset
+			(xyz 12.7 5.6 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 180 0)
+		)
+	)
+)

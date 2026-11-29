@@ -1,0 +1,175 @@
+(footprint "RS232-TTL"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 16.51 -3.175 0)
+		(layer "F.SilkS")
+		(uuid "436edb71-d528-4d52-a4b2-f4c8524f4dea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RS232-TTL"
+		(at 15.875 -1.27 0)
+		(layer "F.Fab")
+		(uuid "6efd606b-4694-4d81-8ace-2ebd853ee968")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "841aa8b1-90ef-49ad-be67-f9c8a0cd9ebb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f486a07a-e1b3-4357-b72d-1e3cfb020453")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7395c8b1-3290-4971-93ea-f5eda2531dc1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -27.94)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b90d5e3-3f68-4e11-b606-1dbf84629845")
+	)
+	(fp_line
+		(start 0 0)
+		(end 31.75 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a5b18e57-ca8b-429f-bdb8-1d3fce5e1763")
+	)
+	(fp_line
+		(start 31.75 -27.94)
+		(end 0 -27.94)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "220e208b-8669-424a-9491-2ec0124b06a4")
+	)
+	(fp_line
+		(start 31.75 0)
+		(end 31.75 -27.94)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c597e986-5377-430b-b003-cf49068a177b")
+	)
+	(pad "" thru_hole circle
+		(at 2.54 -25.4)
+		(size 2.5 2.5)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "809580e1-864d-4ce1-9f8c-231a2d48d663")
+	)
+	(pad "" thru_hole circle
+		(at 29.21 -25.4)
+		(size 2.5 2.5)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "583500a9-e942-4b84-9391-f7cb9bc7cac4")
+	)
+	(pad "1" thru_hole circle
+		(at 12.065 -26.67)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "aa17847b-6e80-469b-9766-b70cdb577115")
+	)
+	(pad "2" thru_hole circle
+		(at 14.605 -26.67)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "a329852a-aec5-42cc-86b1-090eafa286d2")
+	)
+	(pad "3" thru_hole circle
+		(at 17.145 -26.67)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "04494857-e90b-45f6-9618-9f60083e39cd")
+	)
+	(pad "4" thru_hole circle
+		(at 19.685 -26.67)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "300cd1fb-b824-4922-beea-8da2d30f57fa")
+	)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/RS232 TO TTL.stp"
+		(offset
+			(xyz 9 20.5 13.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 180)
+		)
+	)
+	(model "${KISYS3DMOD}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(offset
+			(xyz 12 26.7 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

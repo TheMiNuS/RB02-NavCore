@@ -1,0 +1,9 @@
+# FreeCAD backup/auto-save
+*.FCStd1
+*.FCBak
+*.FCStd~*
+
+# Temporary files
+*.tmp
+*.log
+

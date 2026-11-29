@@ -1,0 +1,151 @@
+(footprint "Raspberry_PI_FAN_40x40x7"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 21.336 -39.116 0)
+		(layer "F.SilkS")
+		(uuid "b45ed0a6-7df3-40ee-a4fa-528e291d1101")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Raspberry_PI_FAN_40x40x7"
+		(at 20.32 -1.524 0)
+		(layer "F.Fab")
+		(uuid "e38f34b8-c4bc-4fc8-8e57-b9b2acdc3bb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57ac2aa0-97d3-4e65-b876-b9f41cf8450d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df3bbc7e-09a8-4cc0-ada9-ffbaf76d00d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "21ec75e1-7ad9-461e-b938-8c29c5dbf116")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0 -40.132)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7139bfb3-7dc8-4ed1-8f30-69a4447a5fe5")
+	)
+	(fp_line
+		(start 0 0)
+		(end 40.132 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "294ddac5-44b3-47a7-b342-77e613c90eb6")
+	)
+	(fp_line
+		(start 40.132 -40.132)
+		(end 0 -40.132)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e870064c-3878-4edd-95f2-7110857a572f")
+	)
+	(fp_line
+		(start 40.132 0)
+		(end 40.132 -40.132)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca5cabda-b68d-430a-b86a-feae0eecdf3f")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.556 -36.576)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "dbe37d76-3aae-4b34-a5ae-8235e89a6d13")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.556 -3.556)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "81b21498-c9cf-45f6-8fe7-010e4b9a7e91")
+	)
+	(pad "" np_thru_hole circle
+		(at 20 -20)
+		(size 36 36)
+		(drill 36)
+		(layers "*.Cu" "*.Mask")
+		(uuid "578430bc-e350-4f74-95ab-33c5b053f85d")
+	)
+	(pad "" np_thru_hole circle
+		(at 36.576 -36.576)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e9675cb8-4dcd-4a4e-87c9-05225cd82dc0")
+	)
+	(pad "" np_thru_hole circle
+		(at 36.576 -3.556)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fc85bb92-f226-4dc6-955d-56b17bfdcfa3")
+	)
+	(model "${KIPRJMOD}/Local_Project_Library/3D Models/FAN 40x40x7mm.step"
+		(offset
+			(xyz 20.5 20 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

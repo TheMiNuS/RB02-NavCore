@@ -1,0 +1,85 @@
+
+(rules PCB PCB_RB02-NavCore.dsn
+  (snap_angle 
+    fortyfive_degree
+  )
+  (autoroute_settings
+    (fanout off)
+    (autoroute off)
+    (postroute on)
+    (vias on)
+    (via_costs 50)
+    (plane_via_costs 5)
+    (start_ripup_costs 100)
+    (start_pass_no 1)
+    (layer_rule F.Cu
+      (active on)
+      (preferred_direction vertical)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 3.9)
+    )
+    (layer_rule B.Cu
+      (active on)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 3.2)
+    )
+  )
+  (rule
+    (width 300.0)
+    (clearance 200.0)
+    (clearance 150.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 200.0 (type "kicad_default"))
+  )
+  (padstack "Via[0-1]_1600:800_um"
+    (shape
+      (circle F.Cu 1600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 1600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_1600:800_um" "Via[0-1]_1600:800_um" default
+  )
+  (via 
+    "Via[0-1]_1600:800_um-kicad_default" "Via[0-1]_1600:800_um" "kicad_default"
+  )
+  (via_rule
+    default "Via[0-1]_1600:800_um"
+  )
+  (via_rule
+    "kicad_default" "Via[0-1]_1600:800_um-kicad_default"
+  )
+  (class default
+    "@:no_net_0" "@:no_net_1"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 300.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "kicad_default"
+    GND "Net-(D201-K)" "Net-(U201-FB)" +5V +3V3 "Net-(U401-C1+)" "Net-(U401-C1-)" "Net-(U401-C2+)"
+    "Net-(U401-C2-)" "Net-(U401-VS+)" "Net-(U401-VS-)" "Net-(U801-XTAL1)" "Net-(U801-XTAL2)" "/Power_Supply_3.3V_5V/VIN" "Net-(D203-K)" "/Serial_Extension/IRQ"
+    "Net-(C1003-Pad1)" "/RS485_Interface/CTRL" "/Dynamic_Pressure_MS4525DO/SCL" "/Dynamic_Pressure_MS4525DO/SDA" "unconnected-(J101-3V3-Pad6)" "/RS485_Interface/RX" "/RS485_Interface/TX" "/RS232_Interface/RX-232"
+    "/RS485_Interface/A" "/RS232_Interface/TX-232" "/RS485_Interface/B" "/Rotary_Encoder/CLK" "/Rotary_Encoder/DT" "/Rotary_Encoder/SWITCH" "Net-(Q601-D)" "Net-(Q602-D)"
+    "Net-(U701-SDO)" "Net-(U801-I2C{slash}~{SPI})" "Net-(U801-~{RESET})" "/Navigation_Ublox-NEO-M_Series/TX-TTL" "/Navigation_Ublox-NEO-M_Series/RX-TTL" "unconnected-(U401-R2OUT-Pad9)" "unconnected-(U401-R2IN-Pad8)" "unconnected-(U401-T2OUT-Pad7)"
+    "/RS232_Interface/RX-TTL" "/RS232_Interface/TX-TTL" "unconnected-(U401-T2IN-Pad10)" "unconnected-(U601-N{slash}C-Pad6)" "unconnected-(U601-INT{slash}SS-Pad5)" "unconnected-(U601-N{slash}C-Pad7)" "unconnected-(U601-N{slash}C-Pad8)" "unconnected-(U801-~{CTSA}-Pad2)"
+    "/Serial_Extension/GPIO3" "/TWAI-CAN-Transceiver/RXD" "unconnected-(U801-~{RTSA}-Pad1)" "/Serial_Extension/GPIO5" "/Serial_Extension/GPIO6" "unconnected-(U801-n.c.{slash}SO-Pad12)" "/Serial_Extension/GPIO4" "/Serial_Extension/GPIO7"
+    "unconnected-(U801-~{CTSB}-Pad16)" "/TWAI-CAN-Transceiver/TXD" "/TWAI-CAN-Transceiver/CANH" "/TWAI-CAN-Transceiver/CANL" "Net-(R501-Pad1)" "Net-(R1001-Pad1)" "Net-(R1002-Pad2)"
+    (clearance_class "kicad_default")
+    (via_rule "kicad_default")
+    (rule
+      (width 300.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)
