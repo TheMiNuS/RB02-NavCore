@@ -1,0 +1,19 @@
+# Global ignores
+*.bak
+*.tmp
+*.swp
+*.log
+*.MOV
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/build/
+dist/
+out/
+/Softs/
+/docs/
+/Code/
+IMG_0109.MOV

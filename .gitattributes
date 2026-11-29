@@ -1,0 +1,54 @@
+# ============================
+# Text files (force LF line endings)
+# ============================
+*.md      text eol=lf
+*.txt     text eol=lf
+*.csv     text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.json    text eol=lf
+
+# KiCad schematic/PCB files (text-based in KiCad 6+)
+/PCB/*.kicad_pro  text eol=lf diff
+/PCB/*.kicad_sch  text eol=lf diff
+/PCB/*.kicad_pcb  text eol=lf diff
+/PCB/*.kicad_sym  text eol=lf diff
+/PCB/*.lib        text eol=lf diff
+/PCB/*.dcm        text eol=lf diff
+
+# KiCad footprints (pretty = text)
+/PCB/*.kicad_mod  text eol=lf diff
+/PCB/*.pretty/*   text eol=lf diff
+
+# ============================
+# Binary files (no diff)
+# ============================
+# FreeCAD project files
+/Case/*.FCStd   binary
+/Case/*.fcstd1  binary
+/Case/*.fcstd2  binary
+
+# FreeCAD meshes & exports
+/Case/*.stl     binary
+/Case/*.obj     binary
+/Case/*.step    binary
+/Case/*.stp     binary
+/Case/*.igs     binary
+/Case/*.iges    binary
+
+# KiCad 3D models
+/PCB/*.step     binary
+/PCB/*.stp      binary
+/PCB/*.wrl      binary
+
+# Images & renders
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.svg           text eol=lf
+*.pdf           binary
+
+# Fabrication outputs
+/release/*      binary
+
